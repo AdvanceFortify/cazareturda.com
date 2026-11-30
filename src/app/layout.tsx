@@ -61,6 +61,11 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
+  verification: {
+    other: {
+      'msvalidate.01': '236DC287CE2EE71295EE9DB84ECA779C',
+    },
+  },
 };
 
 // Global JSON-LD structured data
